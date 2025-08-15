@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-gray-200;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+@layer components {
+  .container {
+    @apply max-w-6xl mx-auto px-4;
+  }
+  
+  .text-display {
+    @apply text-3xl font-semibold;
+  }
+  
+  .text-heading {
+    @apply text-xl font-medium;
+  }
+  
+  .text-body {
+    @apply text-base leading-7;
+  }
+}
+
+:root {
+  --radius: 0.5rem;
+}
